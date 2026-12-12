@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-11T16:01:59Z",
+  "updated_at_utc": "2026-12-12T15:21:39Z",
   "rows": 1490,
   "unique_issn": 297,
-  "matched_publication_year_metrics": 1222,
+  "matched_publication_year_metrics": 1214,
   "quartiles": {
     "Q1": 148,
-    "Q2": 175,
+    "Q2": 167,
     "Q3": 393,
     "Q4": 506,
-    "Aniqlanmagan": 268
+    "Aniqlanmagan": 276
   },
   "serial_api_sources": {
-    "cache": 295,
+    "api": 295,
     "HTTP 404": 2
   },
   "serial_cache_days": 7,
