@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-12T15:21:39Z",
+  "updated_at_utc": "2026-12-13T14:06:02Z",
   "rows": 1490,
   "unique_issn": 297,
   "matched_publication_year_metrics": 1214,
@@ -11,7 +11,7 @@
     "Aniqlanmagan": 276
   },
   "serial_api_sources": {
-    "api": 295,
+    "cache": 295,
     "HTTP 404": 2
   },
   "serial_cache_days": 7,
